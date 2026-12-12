@@ -1,16 +1,18 @@
-## Hi there 👋
+**`making some cool shit`**
 
-<!--
-**juniormelansia/juniormelansia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" alt="java logo" />
+  <img width="14" /> 
 
-Here are some ideas to get you started:
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/rust/dark.svg" height="40" alt="rust logo" />
+  <img width="14" /> 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" height="40" alt="go logo" />
+  <img width="14" />
+  
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="40" alt="spring logo" />
+  <img width="14" />
+
+</div>
+
+
